@@ -1,0 +1,1 @@
+The complete content plan as structured above for Ulaman Bali's brand awareness campaign.
